@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Selected promotional videos, short-form content, and motion-led edits from the EchuVerse portfolio." />
+    <title>EchuVerse | Video Editing</title>
+    <link rel="stylesheet" href="../assets/css/main.css" />
+    <link rel="stylesheet" href="../assets/css/projects.css" />
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <div class="project-header-inner">
+        <a class="project-brand" href="../" data-project-transition
+          >EchuVerse<span>.</span></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="../" data-project-transition
+            ><span class="fas fa-home" aria-hidden="true"></span> Home</a
+          ><a class="project-contact" href="../#four" data-project-transition>
+    			<span class="fas fa-user" aria-hidden="true"></span>
+    			Contact Me
+			</a>
+        </nav>
+      </div>
+    </header>
+    <main id="three" class="main style1 special work-showcase-section">
+      <div class="container">
+        <header class="major work-showcase-header">
+          <span class="work-showcase-eyebrow">SELECTED WORK</span>
+          <h2>Video Editing</h2>
+        </header>
+        <p class="work-showcase-intro">A collection of motion-led stories, promotional videos, reels and visual edits.</p>
+        <div class="project-navigation">
+          <div class="project-search-row">
+            <div class="project-search">
+              <span class="fas fa-search" aria-hidden="true"></span
+              ><input
+                type="search"
+                id="project-search"
+                aria-label="Search by project"
+                placeholder="Search by project"
+              />
+            </div>
+            <span id="project-count" role="status">3 results</span>
+          </div>
+          <nav class="project-tabs" aria-label="Project categories">
+            <a href="../web-development/" data-project-transition>Web Development</a>
+            <a href="../graphic-design/" data-project-transition>Graphic Design</a>
+            <a href="../video-editing/" aria-current="page">Video Editing</a>
+            <a href="../data-visualization/" data-project-transition>Data Visualization</a>
+            <a href="../ai-automation/" data-project-transition>AI Automation</a>
+            <a href="../future-projects/" data-project-transition>Future Projects</a>
+          </nav>
+        </div>
+        <div class="row gtr-150 work-showcase-grid" id="project-grid">
+
+
+<article class="col-4 col-12-medium work-showcase-card video-project-card" data-project data-video-card>
+  <div class="video-project-frame">
+    <img class="video-drive-thumbnail" src="../images/video-thumbnails/MAN.webp" alt="Promotional Video thumbnail" loading="eager" decoding="async">
+    <iframe class="project-video" data-src="https://drive.google.com/file/d/1GjJWRhzsFl0YKdsarFGr-gYGZA3LywBQ/preview" title="Promotional Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" hidden></iframe>
+    <button class="video-play-button" type="button" aria-label="Play Promotional Video"><span class="fas fa-play" aria-hidden="true"></span></button>
+  </div>
+  <div class="work-showcase-content">
+    <span class="video-project-category">BRAND & PROMOTION</span>
+    <h3>Promotional Video</h3>
+    <p>Brand stories, product campaigns and promotional edits designed to capture attention.</p>
+  </div>
+</article>
+
+
+<article class="col-4 col-12-medium work-showcase-card video-project-card" data-project data-video-card>
+  <div class="video-project-frame">
+    <img class="video-drive-thumbnail" src="../images/video-thumbnails/Chebe-Oil.webp" alt="Short-form Content thumbnail" loading="eager" decoding="async">
+    <iframe class="project-video" data-src="https://drive.google.com/file/d/1qniQzqqizhZ1McYizi0erCwlzbSFK_pE/preview" title="Short-form Content" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" hidden></iframe>
+    <button class="video-play-button" type="button" aria-label="Play Short-form Content"><span class="fas fa-play" aria-hidden="true"></span></button>
+  </div>
+  <div class="work-showcase-content">
+    <span class="video-project-category">SOCIAL MEDIA</span>
+    <h3>Short-form Content</h3>
+    <p>Reels, UGC-style ads and social-first video content built for engagement.</p>
+  </div>
+</article>
+
+
+<article class="col-4 col-12-medium work-showcase-card video-project-card" data-project data-video-card>
+  <div class="video-project-frame">
+    <img class="video-drive-thumbnail" src="../images/video-thumbnails/Chebe-2.webp" alt="Motion & Storytelling thumbnail" loading="eager" decoding="async">
+    <iframe class="project-video" data-src="https://drive.google.com/file/d/112JQ7Grb6k45KpAkwIDgDprnsZ-CIWi8/preview" title="Motion & Storytelling" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy" hidden></iframe>
+    <button class="video-play-button" type="button" aria-label="Play Motion & Storytelling"><span class="fas fa-play" aria-hidden="true"></span></button>
+  </div>
+  <div class="work-showcase-content">
+    <span class="video-project-category">CREATIVE STORYTELLING</span>
+    <h3>Motion & Storytelling</h3>
+    <p>Creative cuts, transitions, pacing and visual narratives that bring ideas to life.</p>
+  </div>
+</article>
+        </div>
+        <p id="project-empty" hidden>No projects match your search.</p>
+      </div>
+    </main>
+    <section id="footer">
+      <ul class="icons">
+  <li>
+    <a href="https://github.com/ISRAEL-code-beep" class="icon brands alt fa-github" aria-label="GitHub profile">
+      <span class="label">GitHub</span>
+    </a>
+  </li>
+</ul>
+      <ul class="copyright">
+        <li>&copy; <span data-current-year>2026</span> EchuVerse</li><li>All rights reserved.</li>
+      </ul>
+    </section>
+    <script src="../assets/js/projects.js"></script>
+
+<script>
+(() => {
+  document.querySelectorAll('[data-video-card]').forEach((card) => {
+    const frame = card.querySelector('.video-project-frame');
+    const thumbnail = card.querySelector('.video-drive-thumbnail');
+    const player = card.querySelector('.project-video');
+    const button = card.querySelector('.video-play-button');
+    if (!frame || !thumbnail || !player || !button) return;
+
+    button.addEventListener('click', () => {
+      const embedUrl = player.dataset.src;
+      if (!embedUrl) return;
+      player.src = embedUrl;
+      player.hidden = false;
+      thumbnail.hidden = true;
+      button.hidden = true;
+      frame.classList.add('is-playing');
+    });
+  });
+})();
+</script>
+  </body>
+</html>
