@@ -1,0 +1,205 @@
+/* Graphic Design page only */
+.graphic-page .design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  text-align: left;
+}
+.graphic-page #three .design-card {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #8bcfbe35;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #203b35, #142925);
+}
+.graphic-page .design-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  border-radius: 11px;
+  overflow: hidden;
+  background: #10211f;
+  cursor: zoom-in;
+  line-height: normal;
+}
+.graphic-page .design-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+.graphic-page .design-expand {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #10211fbd;
+  color: #e1fff4;
+  font-size: 14px;
+}
+.graphic-page .design-card-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 5px 3px;
+}
+.graphic-page .design-number {
+  font-size: 23px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1px;
+  color: #a5ebd5;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.graphic-page .design-number::before {
+  content: "";
+  width: 3px;
+  height: 22px;
+  border-radius: 4px;
+  background: linear-gradient(#a5ebd5, #4c9caa);
+}
+.graphic-page button:focus-visible {
+  outline: 2px solid #b6f9e5;
+  outline-offset: 3px;
+}
+.design-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: clamp(12px, 3vw, 36px);
+  border: 0;
+  background: transparent;
+  color: #fff;
+  box-sizing: border-box;
+  overflow: auto;
+}
+.design-dialog::backdrop {
+  background: #050d0df2;
+  backdrop-filter: blur(9px);
+}
+.design-dialog[open] {
+  display: grid;
+  place-items: center;
+  animation: design-reveal 0.2s ease both;
+}
+@keyframes design-reveal {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.design-viewer {
+  width: min(1200px, 100%);
+  display: grid;
+  gap: 12px;
+}
+.design-viewer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #b6f9e5;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+}
+.design-viewer-stage {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 12px;
+}
+.design-viewer-stage img {
+  display: block;
+  width: 100%;
+  height: min(76vh, 900px);
+  object-fit: contain;
+}
+.design-dialog button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #80e5ca55;
+  border-radius: 50%;
+  background: #18342e;
+  color: #e1fff4 !important;
+  box-shadow: none;
+  line-height: 1;
+  cursor: pointer;
+}
+.design-dialog button:hover {
+  background: #37695d;
+}
+body.design-preview-open {
+  overflow: hidden;
+}
+@media (max-width: 980px) {
+  .graphic-page .design-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+@media (max-width: 540px) {
+  .graphic-page .design-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .graphic-page .design-number {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .graphic-page .design-number::before {
+    height: 19px;
+    width: 3px;
+  }
+
+  .graphic-page .design-card-bar a,
+  .graphic-page .design-card-bar button {
+    font-size: 8px !important;
+    padding: 9px 8px !important;
+    line-height: 1.2;
+    white-space: nowrap;
+    letter-spacing: 0;
+    box-sizing: border-box;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  .design-viewer-stage {
+    grid-template-columns: 32px minmax(0, 1fr) 32px;
+    gap: 5px;
+  }
+  .design-viewer-stage button {
+    width: 32px;
+    height: 38px;
+  }
+}
+
+
