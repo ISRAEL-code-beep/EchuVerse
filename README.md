@@ -81,3 +81,5 @@ This repository also includes third-party libraries and assets. Their original n
 ---
 
 Built and maintained as my personal portfolio: **EchuVerse**.
+
+EchuVerse is my personal creative portfolio, built to showcase my work and digital projects.
